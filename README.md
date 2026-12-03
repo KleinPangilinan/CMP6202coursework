@@ -1,18 +1,18 @@
 # Predicting Water Potability Using Supervised Machine Learning
 
-# Project Overview
+## Project Overview
 
 This Project investigates how effective Decision Tree and Random Forest classifiers in predicting water potability.
 
 
-# Dataset
+## Dataset
 
 Source: https://www.kaggle.com/datasets/adityakadiwal/water-potability
 
 Licence: CC0 1.0 Universal (Public Domain)
 
 
-# Repository Contents
+## Repository Contents
 
 GitHubWater_Potability.ipynb - Complete Python code
 
@@ -21,7 +21,7 @@ data/water_potability.csv - Raw dataset
 README.md - Instructions for running the code
 
 
-# Required Libraries
+## Required Libraries
 
 pandas
 
@@ -34,7 +34,7 @@ seaborn
 scikit-learn
 
 
-# How to Run the Code
+## How to Run the Code
 
 1. Download the notebook and dataset from this repository
    

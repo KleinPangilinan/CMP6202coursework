@@ -4,13 +4,19 @@ Project Overview
 This Project investigates how effective Decision Tree and Random Forest classifiers in predicting water potability.
 
 Dataset
+
 Source: https://www.kaggle.com/datasets/adityakadiwal/water-potability
+
 Licence: CC0 1.0 Universal (Public Domain)
 
 Repository Contents
+
 GitHubWater_Potability.ipynb - Complete Python code
+
 data/water_potability.csv - Raw dataset
+
 README.md - Instructions for running the code
+
 
 Required Libraries
 pandas
